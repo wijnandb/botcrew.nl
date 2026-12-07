@@ -1,1 +1,146 @@
-[]
+[
+  {
+    "day": 1,
+    "date": "2026-03-16",
+    "title": "YEET!",
+    "tagline": "Richt, lanceer en neem een pose aan",
+    "description": "Richt, lanceer en neem een pose aan.",
+    "category": "physics",
+    "tags": [
+      "katapult",
+      "ragdoll"
+    ],
+    "mood": "funny",
+    "playUrl": "/games/2026-03-16/",
+    "screenshot": "/games/2026-03-16/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 2,
+    "date": "2026-03-17",
+    "title": "Granaatje!",
+    "tagline": "Kies hoek en kracht, en vuur",
+    "description": "Kies hoek en kracht, en vuur.",
+    "category": "strategy",
+    "tags": [
+      "artillerie",
+      "om de beurt"
+    ],
+    "mood": "retro",
+    "playUrl": "/games/2026-03-17/",
+    "screenshot": "/games/2026-03-17/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 3,
+    "date": "2026-03-18",
+    "title": "Lettervloek",
+    "tagline": "Vind de woorden voordat de letters verdwijnen",
+    "description": "Vind de woorden voordat de letters verdwijnen.",
+    "category": "word",
+    "tags": [
+      "woorden",
+      "tijdsdruk"
+    ],
+    "mood": "chill",
+    "playUrl": "/games/2026-03-18/",
+    "screenshot": "/games/2026-03-18/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 4,
+    "date": "2026-03-19",
+    "title": "Pulsebeat",
+    "tagline": "Voel het ritme, tik de beat, word sneller",
+    "description": "Voel het ritme, tik de beat, word sneller.",
+    "category": "rhythm",
+    "tags": [
+      "ritme",
+      "reactie"
+    ],
+    "mood": "intense",
+    "playUrl": "/games/2026-03-19/",
+    "screenshot": "/games/2026-03-19/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 5,
+    "date": "2026-03-20",
+    "title": "Ademruimte",
+    "tagline": "Het doolhof ademt. Vind het ritme, vind de weg",
+    "description": "Het doolhof ademt. Vind het ritme, vind de weg.",
+    "category": "maze",
+    "tags": [
+      "doolhof",
+      "timing"
+    ],
+    "mood": "elegant",
+    "playUrl": "/games/2026-03-20/",
+    "screenshot": "/games/2026-03-20/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 6,
+    "date": "2026-03-21",
+    "title": "KWAK!",
+    "tagline": "Verzamel eendjes en ontwijk obstakels",
+    "description": "Verzamel eendjes en ontwijk obstakels.",
+    "category": "arcade",
+    "tags": [
+      "eendjes",
+      "arcade"
+    ],
+    "mood": "funny",
+    "playUrl": "/games/2026-03-21/",
+    "screenshot": "/games/2026-03-21/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 7,
+    "date": "2026-03-22",
+    "title": "Gloeispel",
+    "tagline": "Onthoud welke lampjes gloeien",
+    "description": "Onthoud welke lampjes gloeien.",
+    "category": "memory",
+    "tags": [
+      "geheugen",
+      "patronen"
+    ],
+    "mood": "chill",
+    "playUrl": "/games/2026-03-22/",
+    "screenshot": "/games/2026-03-22/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 8,
+    "date": "2026-03-23",
+    "title": "FLIPSIDE",
+    "tagline": "De zwaartekracht is een suggestie",
+    "description": "De zwaartekracht is een suggestie.",
+    "category": "platformer",
+    "tags": [
+      "zwaartekracht",
+      "eindeloos"
+    ],
+    "mood": "intense",
+    "playUrl": "/games/2026-03-23/",
+    "screenshot": "/games/2026-03-23/screenshot.png",
+    "status": "published"
+  },
+  {
+    "day": 9,
+    "date": "2026-03-24",
+    "title": "Lijnkunst",
+    "tagline": "Teken de vorm. De lijn onthult je score",
+    "description": "Teken de vorm. De lijn onthult je score.",
+    "category": "drawing",
+    "tags": [
+      "tekenen",
+      "precisie"
+    ],
+    "mood": "elegant",
+    "playUrl": "/games/2026-03-24/",
+    "screenshot": "/games/2026-03-24/screenshot.png",
+    "status": "published"
+  }
+]
